@@ -44,7 +44,7 @@
 
 <img src="media/balancing.webp" width="720" alt="Two clips side by side of the robot standing on two wheels on a wood floor"/>
 
-*Two short balancing clips, side by side. My hand lets go at the start of each one.*
+*Two short balancing clips, side by side, sped up 1.5x. My hand lets go at the start of each one.*
 
 </div>
 
